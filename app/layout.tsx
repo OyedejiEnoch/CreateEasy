@@ -14,7 +14,7 @@ const spaceGrotesk = Space_Grotesk({
 
 export const metadata: Metadata = {
   title: 'CreateEasy | Content Creation Made Effortless',
-  description: 'Create content easily without having to start from scratch.',
+  description: 'The modern AI-powered workspace for creators and social media managers. Generate, design, and publish stunning content across all platforms without the design guesswork.',
 };
 
 export default function RootLayout({children}: {children: React.ReactNode}) {
